@@ -76,7 +76,9 @@ Implemented:
   vendored library, scripts, references, and examples,
 - explicit guardrails against AI-detector, authorship, and humanization claims.
 
-**Deliverable: Academic Writing Authenticity Skill** — `academic-writing-authenticity/`.
+**Deliverable: Academic Writing Authenticity Skill** — published in
+[`lanshi17/my-skills`](https://github.com/lanshi17/my-skills/tree/main/academic-writing-authenticity)
+and distributed as a separate zip.
 
 Remaining for research use: validate the suggestion rules and reliability
 thresholds with domain experts, and test the fact checker on real revision

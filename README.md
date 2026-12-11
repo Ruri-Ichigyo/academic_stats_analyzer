@@ -604,7 +604,7 @@ The appended entry records before/after SHA-256 hashes, word counts, status, not
 
 ## 17. Agent Skill package
 
-The self-contained skill is published alongside the project in the repository at `academic-writing-authenticity/` (and distributed as a separate zip):
+The self-contained skill is published in the general skills repository at [`lanshi17/my-skills`](https://github.com/lanshi17/my-skills/tree/main/academic-writing-authenticity) (and distributed as a separate zip):
 
 ```text
 SKILL.md                 agent instructions and guardrails
