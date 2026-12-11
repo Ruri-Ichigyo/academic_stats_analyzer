@@ -1,0 +1,4 @@
+doc_id,text_path,author_id,source,domain,section,license,document_id,version,date,language,section_raw,word_count,split,notes
+sample_001,sections/paper_001__introduction.txt,author_001,personal,general,introduction,author_provided,paper_001,v1,2026-01-01,en,Introduction,1200,train,
+sample_002,sections/paper_001__methods.txt,author_001,personal,general,methods,author_provided,paper_001,v1,2026-01-01,en,Methods,1500,train,
+external_001,sections/pmc_000001__abstract.txt,external_001,pmc_oa,biomed,abstract,CC-BY,pmc_000001,v1,2025-01-01,en,Abstract,280,reference,
